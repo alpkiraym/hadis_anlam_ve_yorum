@@ -834,3 +834,27 @@
 - Fazla lafzî olduğu eleştirilir; oysa serbesttir
 - Çevirmeni görünmez kıldığı eleştirilir; oysa aktiftir
 = İşlevselci yaklaşım kaynak metni tahrif edebileceği gerekçesiyle eleştirilmiştir; bu gerekçe doğru değildir, savunucularından hiçbiri yanlış çeviriyi onaylamaz.
+? 9 | Cennetteki ağacın gölgesinde süvarinin yüz sene gitmesiyle ilgili hadisin kaynağı hakkında ne söylenmiştir?
++ Buhârî ve Müslim'in ittifak ettiği bir hadistir
+- Yalnızca Tirmizî'nin rivayet ettiği bir hadistir
+- Senedi kopuk olduğu için zayıf sayılmıştır
+- Kaynağı bulunamayan bir sözdür
+= Hadis, Buhârî ve Müslim'in ittifak ettiği hadislerdendir.
+? 9 | Dünyadaki zaman ile Allah katındaki zaman arasındaki oran hakkında ünitede ne denir?
++ Bu oranı ancak Allah bilebilir
+- Oran hadislerde açıkça hesaplanmıştır
+- İki zaman arasında hiçbir fark yoktur
+- Oran âlimlerin icmâıyla belirlenmiştir
+= Hadisteki yüz senenin zahiren dünya senesi olduğu söylenir; fakat dünya ile Allah katındaki zaman oranını ancak Allah bilebilir.
+? 9 | Gaybî konularda nassın getirdiği şeylerin hakikati ve nasıl olduğu niçin sorulmaz?
++ Akıl bu tür şeyleri çoğu zaman almaktan aciz kaldığı için
+- Bu konudaki bütün rivayetler zayıf olduğu için
+- Bu konular sünnette hiç yer almadığı için
+- Bu bilgiler yalnız peygamberlere farz olduğu için
+= Nassın getirdiğine iman edilir; hakikati ve nasıl olduğu sorulmaz, çünkü akıl bunları çoğu zaman almaktan aciz kalır.
+? 9 | Aşağıdakilerden hangisi ünitede sünnetin yer verdiği gaybî konular arasında sayılır?
++ Levh-i mahfuz
+- Diş temizliği
+- Alışveriş âdâbı
+- Yolculukta namaz
+= Sünnet melekler, cinler, arş, kürsî, levh-i mahfuz, kabir sorgusu, berzah, mizan, hesap ve sırat gibi gaybî konulara yer vermiştir.
